@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Webcon Partners</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">WEBCON</p>
+          <h1>Webcon Partners</h1>
+        </div>
+        <div class="generated" id="generated-at">Loading data...</div>
+      </header>
+
+      <section class="dashboard-grid" aria-label="Webcon partner dashboard widgets">
+        <article class="widget widget-wide" aria-labelledby="releases-title">
+          <div class="widget-header">
+            <div>
+              <p class="widget-kicker">Release Notes</p>
+              <h2 id="releases-title">Releases</h2>
+            </div>
+            <button class="info-button" type="button" aria-label="About releases" data-tooltip="Released WEBCON versions from the past three months, newest first.">?</button>
+          </div>
+          <label class="select-label" for="release-select">Released version</label>
+          <select id="release-select" class="release-select"></select>
+          <div id="release-content" class="item-list"></div>
+        </article>
+
+        <article class="widget" aria-labelledby="uat-title">
+          <div class="widget-header">
+            <div>
+              <p class="widget-kicker">Current Sprint</p>
+              <h2 id="uat-title">UAT</h2>
+            </div>
+            <button class="info-button" type="button" aria-label="About UAT" data-tooltip="Current sprint cards labeled UAT/Demo_needed and their current status.">?</button>
+          </div>
+          <div id="uat-list" class="item-list"></div>
+        </article>
+
+        <article class="widget" aria-labelledby="design-title">
+          <div class="widget-header">
+            <div>
+              <p class="widget-kicker">Current Sprint</p>
+              <h2 id="design-title">Design Approval</h2>
+            </div>
+            <button class="info-button" type="button" aria-label="About design approval" data-tooltip="Current sprint cards labeled DesignApproval and their current status.">?</button>
+          </div>
+          <div id="design-list" class="item-list"></div>
+        </article>
+
+        <article class="widget" aria-labelledby="priority-title">
+          <div class="widget-header">
+            <div>
+              <p class="widget-kicker">Current Sprint</p>
+              <h2 id="priority-title">Priority</h2>
+            </div>
+            <button class="info-button" type="button" aria-label="About priority" data-tooltip="Current sprint cards with Severity set to H1 - High.">?</button>
+          </div>
+          <div id="priority-list" class="item-list"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

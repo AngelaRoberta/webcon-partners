@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "test": "node --test scripts/*.test.js",
+    "generate:webcon-partners": "node scripts/generate-webcon-partners-data.js"
+  },
+  "devDependencies": {}
+}
